@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Project: local data that must never be committed ----
+# See docs/data-policy.md
+/data/
+/audit_store/
+/output/
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+# Invented examples are the one exception
+!/examples/**/*.csv
+!/examples/**/*.jsonl

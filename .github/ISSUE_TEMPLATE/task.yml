@@ -1,0 +1,25 @@
+name: Task
+description: A piece of work to be done
+body:
+  - type: markdown
+    attributes:
+      value: "**This is public.** Do not include names, docket numbers, or text copied from a source. Point to a title and page instead."
+  - type: textarea
+    id: goal
+    attributes:
+      label: What needs doing, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How will you know it is finished?
+      placeholder: "- [ ] "
+    validations:
+      required: true
+  - type: textarea
+    id: depends
+    attributes:
+      label: Depends on
+      description: "Other issues that must come first, such as #12"

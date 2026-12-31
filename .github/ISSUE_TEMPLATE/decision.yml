@@ -1,0 +1,22 @@
+name: Decision or question
+description: Something to settle before work can go on
+labels: ["needs-decision"]
+body:
+  - type: markdown
+    attributes:
+      value: "**This is public.** Do not include names, docket numbers, or text copied from a source. Point to a title and page instead."
+  - type: textarea
+    id: question
+    attributes:
+      label: What needs deciding?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options, with the main gain and cost of each
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: Fill in once decided, and add it to docs/decisions.md

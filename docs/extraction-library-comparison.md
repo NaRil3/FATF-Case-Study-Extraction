@@ -1,6 +1,6 @@
 # Docling or Xberg: test results
 
-Tested 31 December 2026 and 1 January 2027 for [issue 1](../../../issues/1). This page gives a recommendation. The decision itself goes in the [decision log](decisions.md) once it is made.
+Tested 31 December 2026 and 1 January 2027 for [issue 1](../../../issues/1). Docling was chosen on the basis of these results: see D14 in the [decision log](decisions.md).
 
 ## Recommendation
 

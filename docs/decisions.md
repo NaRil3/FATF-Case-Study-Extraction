@@ -19,12 +19,12 @@ What was decided, when, and why. Add new entries at the bottom. If a decision ch
 | D11 | 2026-12-20 | Everything runs locally. Audit records stay on the user's machine and only a scrubbed map is shareable. | Keeps evidence traceable without publishing identities. |
 | D12 | 2026-12-20 | Build Python scripts first. A skills-only mode comes later. | Report layouts need real document parsing. |
 | D13 | 2026-12-31 | Code licence is MIT. | Simple and permissive. |
+| D14 | 2027-01-02 | Extract reports with Docling, with text recognition (OCR) off by default. A separate small script finds where case study boxes start and end. Renting a cloud GPU is optional, for bulk runs of published reports. | Docling kept boxes, tables and footnotes cleaner than Xberg, but neither tool marks box edges. A laptop is fast enough for the MVP. See the [test results](extraction-library-comparison.md). |
 
 ## Still open
 
 Each of these has an issue labelled [`needs-decision`](../../../issues?q=is%3Aissue+label%3Aneeds-decision).
 
-- Which extraction library to use: Docling or Xberg
 - Whether output is a plain table of edges or a graph database
 - Whether docket numbers and company names are kept, and where
 - How to define "strong" evidence
